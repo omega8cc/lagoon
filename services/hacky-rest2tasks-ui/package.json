@@ -36,7 +36,7 @@
     "apollo-client": "^1.2.2",
     "compression": "^1.6.2",
     "ejs": "^2.5.6",
-    "express": "^4.15.3",
+    "express": "^4.20.0",
     "fetch-everywhere": "^1.0.5",
     "graphql-anywhere": "^3.0.1",
     "graphql-tag": "^2.1.0",
